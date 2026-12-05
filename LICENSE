@@ -1,0 +1,12 @@
+Copyright (c) 2026 ITU Robotics Laboratory (ITUROBLAB), Istanbul Technical University.
+All rights reserved.
+
+This repository is a placeholder for the paper "NeuroBathyNet: Uncertainty-Guided
+Correlation Learning for Loop Closure in Bathymetric SLAM" (submitted to Autonomous
+Robots). The code, trained models and data products will be released upon
+acceptance, under a license announced at that time.
+
+No license is granted for the text, figures, animations or any other material in
+this repository or on the project website. They may not be copied, modified,
+redistributed or used, in whole or in part, without prior written permission
+from the authors.
