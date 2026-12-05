@@ -23,7 +23,7 @@ single initial guess, it scores every candidate pose in a window around the navi
 descriptors, combines the scores with the navigation prior into a pose and its covariance, and gives the pose graph
 a closure covariance that does not count the drift prior twice.
 
-**Project page:** https://ituroblab.github.io/NeuroBathyNet/
+**Project page:** https://ituroblab.github.io/NeuroBathyNet-website/
 
 ## Highlights
 
