@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/paper-submitted%20to%20Autonomous%20Robots-1F5AA6" alt="paper">
   <img src="https://img.shields.io/badge/code-released%20upon%20acceptance-lightgrey" alt="code">
-  <a href=" https://ituroblab.github.io/NeuroBathyNet-website/"><img src="https://img.shields.io/badge/project-page-2E7D32" alt="project page"></a>
+  <a href="https://ituroblab.github.io/NeuroBathyNet-website/"><img src="https://img.shields.io/badge/project-page-2E7D32" alt="project page"></a>
 </p>
 
 <p align="center">
